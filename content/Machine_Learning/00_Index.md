@@ -3,7 +3,7 @@
 Welcome to the ML Engineering Knowledge Base. This curriculum is structured into 5 phases over 15 weeks.
 
 ## Phase 1: Foundations & Classical Machine Learning (Weeks 1-4)
-* [[Week 1 - Intro to ML and SWE Basics]]
+* [[Week 1 - Intro to ML and SWE BasicsWeek 1 - Intro to ML and SWE BasicsไไwUntitledssindexindexindex]]
 * [[Week 2 - Classification, Metrics and Model Selection]]
 * [[Week 3 - Trees, Ensembles and Unsupervised Learning]]
 * [[Week 4 - Software Engineering for Data Scientists]]
